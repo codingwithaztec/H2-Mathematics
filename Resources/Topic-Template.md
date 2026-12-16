@@ -1,7 +1,9 @@
 # [Subtopic Name]
 
 **Syllabus:** 9758 — [number and topic, e.g. 5.1 Differentiation]
+
 **Status:** [Not Started / In Progress / Done] (started [date], completed [date])
+
 **Sources:** [lecture notes, tutorials, textbooks used]
 
 ---

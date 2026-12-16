@@ -1,7 +1,9 @@
 # Parametric Differentiation
 
 **Syllabus:** 9758 — 5.1 Differentiation
+
 **Status:** Done (started and completed 11 Nov 2026)
+
 **Sources:** RI JC H2 Mathematics — Chapter 6A (lecture notes), Tutorial C6A
 
 ---
